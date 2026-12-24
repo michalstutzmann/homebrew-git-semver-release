@@ -1,11 +1,10 @@
 class GitSemverRelease < Formula
   desc "Semantic versioning tool for Git using conventional commits"
   homepage "https://github.com/michalstutzmann/git-semver-release"
-  url "https://github.com/michalstutzmann/git-semver-release/releases/download/v3.0.0/git-semver-release"
-  sha256 "26cee772012a6fc86baca69450f1851a23e09d07ede3a2f2a169522fc7c03003"
+  url "https://github.com/michalstutzmann/git-semver-release/releases/download/v3.1.0/git-semver-release"
+  sha256 "f90860dd2b33161548979f26b9c3da58b158369b8d9d581476434ba1ab6f7ac8"
   license "Apache-2.0"
 
-  depends_on "bash"
   depends_on "git"
 
   def install
